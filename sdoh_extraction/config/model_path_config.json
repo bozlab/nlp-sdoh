@@ -1,0 +1,6 @@
+{
+    "llama3.1-8B" : "./models/Meta-Llama-3.1-8B-Instruct",
+    "llama3.1-70B" : "./models/Meta-Llama-3.1-70B-Instruct",
+    "medgemma-27B" : "./models/Google-MedGemma-27B",
+    "gemma3-27B" : "./models/Google-Gemma3-27B"
+}

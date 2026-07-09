@@ -1,0 +1,564 @@
+{
+  "section_rules": [
+    {
+      "literal": "Assessment/Plan",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "Nutritional Assessment",
+      "category": "nutrition_consult_retain"
+    },
+    {
+      "literal": "Height/Weight/BMI:",
+      "category": "nutrition_consult_discard"
+    },
+    {
+      "literal": "Labs:",
+      "category": "nutrition_consult_discard"
+    },
+    {
+      "literal": "People communicated with:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Attending note:",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "attending note:",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "Allergies",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Dispo:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "agree with the note as documented except as noted:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "ALLERGIES:",
+      "category": "progress_note_discard"
+    },
+     {
+      "literal": "MEDICATIONS:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Problem list:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Comments Signature and Credential:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Attending Attestation:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Progress Note Entered On:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Performed On:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Nursing Note Type :",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Progress Note Subject :",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Additional Clinical Information",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Teaching-Supervisory Addendum-Brief",
+      "category": "teaching_addendum_retain"
+    },
+    {
+      "literal": "Situation/Subject :",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Background :",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Assessment/Action :",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Reccomendation/Plan :",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Social Services Progress Note:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Created by:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Created on:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Last Modified by:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "General:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Eye:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Ear/Nose/Mouth/Throat:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Respiratory:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "OSA Screen/STOP-BANG:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Cardiac:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Vascular:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Neurologic:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Gastrointestinal:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Gastrourinary/Renal:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Endocrine:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Musculoskeletal:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Immune/Infectious Disease:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Other:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Functional Assessment",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Surgical History",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Anesthesia History",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Chief Complaint:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "HPI:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Chief Complaint",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Reason for Consultation",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "PLAN:",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "IMPRESSION/PLAN:",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "Impression and Plan",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "Social History",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "SOCIAL HISTORY",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Family History",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Advanced directives/POA:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Hospice eligibility:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Understanding of prognosis",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Advanced care planning",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Palliative care encounter",
+      "category": "progress_note_retain"
+    },
+        {
+      "literal": "Palliative care status",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Care plan discussed with:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "History of Present Illness",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Brief History of Present Illness",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "HISTORY OF PRESENT ILLNESS",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "CHEIF COMPLAINT:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Intake/Output:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Education and Follow-up:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Accompanied by:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Source of history:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Last Modified on:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Outcome Note Subject :",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Comments",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Subjective",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Objective",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Vitals & Measurements",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Physical Exam",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Lab Results",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Diagnostic Results",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Inpatient Medications",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Orders:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Note:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Review of Systems",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "PATIENT NAME:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "DOCUMENT TYPE:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "REASON FOR HOSPITALIZATION:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "DATE OF SERVICE:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Attending Note:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Medications Given:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Health Status",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "New Problems/Compaints:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Vital Signs:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Active Inpt Meds",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Active IV Meds",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Active PRN Meds",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Physical Examination:",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Physical Examination",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Pain Assessment",
+      "category": "progress_note_discard"
+    },
+    {
+      "literal": "Plan:",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "Counseled:",
+      "category": "progress_note_retain"
+    },
+    {
+      "literal": "Date of admission:",
+      "category": "discharge_discard"
+    },
+    {
+      "literal": "Date of discharge:",
+      "category": "discharge_discard"
+    },
+    {
+      "literal": "Reason for admission:",
+      "category": "discharge_retain"
+    },
+    {
+      "literal": "Discharge diagnosis:",
+      "category": "discharge_retain"
+    },
+    {
+      "literal": "Results review",
+      "category": "discharge_discard"
+    },
+    {
+      "literal": "Hospital Course:",
+      "category": "impression_plan_retain"
+    },
+    {
+      "literal": "Discharge Plan",
+      "category": "discharge_retain"
+    },
+    {
+      "literal": "Patient:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "MRN:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "FIN:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Age:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Sex:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "DOB:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Associated Diagnoses:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Author:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Location:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Clinic:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Assistance:",
+      "category": "social_work_retain"
+    },
+    {
+      "literal": "Treatment:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Study PT:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Referral from Distress Screening:",
+      "category": "social_work_discard"
+    },
+    {
+      "literal": "Intervention:",
+      "category": "social_work_retain"
+    },
+    {
+      "literal": "Basic Information",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "Emory Employee:",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "Emory University Staff:",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "Patient Name:",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "Date of Service:",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "Encounter No.:",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "Attending Physician:",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "Referring Physician:",
+      "category": "covid_triage_note_discard"
+    },
+    {
+      "literal": "I recently saw",
+      "category": "surgery_note_retain"
+    },
+    {
+      "literal": "Sincerely",
+      "category": "surgery_note_discard"
+    },
+    {
+      "literal": "Document Type:",
+      "category": "surgery_note_discard"
+    },
+    {
+      "literal": "Document Type:",
+      "category": "surgery_note_discard"
+    },
+    {
+      "literal": "Visit Information",
+      "category": "surgery_note_discard"
+    },
+    {
+      "literal": "Cheif Complaint",
+      "category": "surgery_note_retain"
+    },
+    {
+      "literal": "Problem List/Past Medical History",
+      "category": "surgery_note_discard"
+    },
+    {
+      "literal": "Life Status",
+      "category": "surgery_note_retain"
+    },
+    {
+      "literal": "Prior therapy:",
+      "category": "surgery_note_discrd"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+Patient_ID,Note_ID,Note_Type,label,label_verbose,Line,text,Prediction
+A,1,Nursing Note,SOCIAL_SUPPORT,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",0,"NURSING PROGRESS NOTE
+Pt appeared comfortable in bed.",NO_SDOH
+A,1,Nursing Note,SOCIAL_SUPPORT,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",1,Family at bedside.,"PARENTAL,SOCIAL_SUPPORT"
+A,1,Nursing Note,SOCIAL_SUPPORT,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",2,Will recheck during morning rounds.,NO_SDOH
+A,3,Progress Note,"RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",0,"People communicated with:
+	pt and pt's husband.
+","RELATIONSHIP,SOCIAL_SUPPORT"
+A,3,Progress Note,"RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",1,"Chief Complaint:
+	",NO_SDOH
+A,3,Progress Note,"RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",2,pt presents with concerns following surgical resection of primary lung tumor.,NO_SDOH
+A,3,Progress Note,"RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",3,"Recently experiencing increased SOB.
+",NO_SDOH
+A,3,Progress Note,"RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",4,"Subjective
+	: I recently met with the pt and her husband to discuss her SOB.","RELATIONSHIP,SOCIAL_SUPPORT"
+A,3,Progress Note,"RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",5,Husband involved in post-surgical recovery and supports patient's medical needs at home.,"RELATIONSHIP,SOCIAL_SUPPORT"
+A,3,Progress Note,"RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",6,I've ordered imaging and pathology to check for mets.,NO_SDOH
+A,4,Discharge Plan Summary,"SOCIAL_SUPPORT, TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:non-adverse,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",0,"Discharge Plan
+	: patient discharged home with family in private vehicle.","HOUSING,TRANSPORTATION,SOCIAL_SUPPORT"
+B,5,Social Services Note,EMPLOYMENT,"EMPLOYMENT:adverse,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent",0,"Assistance:
+	Pt has concerns regarding finances and medical bills. Pt recently left their job due to limitations following progression of disease.",EMPLOYMENT
+B,5,Social Services Note,EMPLOYMENT,"EMPLOYMENT:adverse,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent",1,Inquiring about possibility of applying for medical disability benefits.,NO_SDOH
+B,6,Social Services Note,NO_SDOH,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent",0,"Assistance:
+	Pt was approved for [name] Medical Financial Assistance Grant.",NO_SDOH
+B,6,Social Services Note,NO_SDOH,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent",1,Will discuss remaining balance and payment options with pt.,NO_SDOH
+C,8,H&P,"HOUSING, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:non-adverse,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:adverse,PARENTAL:notPresent",0,"Subjective
+	: Pt is experiencing progression of symptoms associated with metastatic lung cancer diagnosis.",NO_SDOH
+C,8,H&P,"HOUSING, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:non-adverse,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:adverse,PARENTAL:notPresent",1,Patient currently lives alone and is not able to return home independently in her current medical state.,HOUSING
+C,8,H&P,"HOUSING, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:non-adverse,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:adverse,PARENTAL:notPresent",2,We discussed home health options and she will consult with out-of-state family members to discuss options.,"HOUSING,SOCIAL_SUPPORT"
+D,9,Nutrition Note,PARENTAL,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:non-adverse",0,"Over the course of the past month, the pt has lost a substantial amount of weight.",NO_SDOH
+D,9,Nutrition Note,PARENTAL,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:non-adverse",1,Discussed typical eating schedule w/ pt who noted that it is difficult for her to manage her own meals while caring for her young children throughout the day.,PARENTAL
+D,9,Nutrition Note,PARENTAL,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:non-adverse",2,Discussed prepared meal plan and nutrition supplement shake options.,NO_SDOH
+D,10,Patient Communication,NO_SDOH,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent",0,Patient called to reschedule appointment on [date].,NO_SDOH
+D,10,Patient Communication,NO_SDOH,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent",1,Will need to reach out to Oncology to discuss availability in the following week.,NO_SDOH
+E,11,H&P,"EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",0,"Subjective
+	: Pt was diagnosed with stage II NSCLC on [date]. Underwent surgical resection on [date] and multiple rounds of chemotherapy starting on [date] and ending on [date]. Pt has been in remission for 5 years and presents for a routine scan.",NO_SDOH
+E,11,H&P,"EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",1,Pt's sister accompanies for emotional support.,SOCIAL_SUPPORT
+E,11,H&P,"EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",2,"Pt recently relocated to [location] and traveled 2 hours for this appointment, also seeking referrals to oncologists in that area.
+",TRANSPORTATION
+E,11,H&P,"EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",3,"EDUCATION: college graduate
+",EDUCATION
+E,11,H&P,"EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",4,"ALCOHOL USAGE: 1 drink/week
+",NO_SDOH
+E,11,H&P,"EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent",5,SMOKING STATUS: lifetime non-smoker,NO_SDOH

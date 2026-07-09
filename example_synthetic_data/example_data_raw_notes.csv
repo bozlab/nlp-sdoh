@@ -1,0 +1,42 @@
+Patient_ID,Note_ID,Note_Type,raw_text,label,label_verbose
+A,1,Nursing Note,"NURSING PROGRESS NOTE
+Pt appeared comfortable in bed. Family at bedside. Will recheck during morning rounds.",SOCIAL_SUPPORT,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent"
+A,2,General Lab Report,"Lab Results:
+Patient's thyroid levels are normal.",not reviewed by human annotators,not reviewed by human annotators
+A,3,Progress Note,"PROGRESS NOTE
+PATIENT NAME: [patient name]
+DATE OF SERVICE: [date]
+People communicated with: pt and pt's husband.
+Allergies
+	No reported allergies to medications.
+Physical Exam
+	Cardiac: blood pressure slightly elevated.
+	Respiratory: shallow breaths.
+	Ear/Nose/Mouth/Throat: normal.
+Chief Complaint: pt presents with concerns following surgical resection of primary lung tumor. Recently experiencing increased SOB.
+Subjective: I recently met with the pt and her husband to discuss her SOB. Husband involved in post-surgical recovery and supports patient's medical needs at home. I've ordered imaging and pathology to check for mets.
+Comments Signature and Credential: Dr. [name] on [date]","RELATIONSHIP, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:non-adverse,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent"
+A,4,Discharge Plan Summary,"Date of admission: [date]
+Date of discharge: [date]
+Discharge Plan: patient discharged home with family in private vehicle.","SOCIAL_SUPPORT, TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:non-adverse,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent"
+B,5,Social Services Note,"Patient: [name]
+DOB: [date]
+Assistance: Pt has concerns regarding finances and medical bills. Pt recently left their job due to limitations following progression of disease. Inquiring about possibility of applying for medical disability benefits.
+Author: [name]",EMPLOYMENT,"EMPLOYMENT:adverse,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent"
+B,6,Social Services Note,"Patient: [name]
+DOB: [date]
+Assistance: Pt was approved for [name] Medical Financial Assistance Grant. Will discuss remaining balance and payment options with pt.",NO_SDOH,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent"
+C,7,General Lab Report,Lab Results: All ordered labs fall within normal range.,not reviewed by human annotators,not reviewed by human annotators
+C,8,H&P,"HISTORY AND PROGRESS
+PATIENT NAME: [name]
+DOB: [date]
+Subjective: Pt is experiencing progression of symptoms associated with metastatic lung cancer diagnosis. Patient currently lives alone and is not able to return home independently in her current medical state. We discussed home health options and she will consult with out-of-state family members to discuss options.","HOUSING, SOCIAL_SUPPORT","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:non-adverse,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:adverse,PARENTAL:notPresent"
+D,9,Nutrition Note,"Over the course of the past month, the pt has lost a substantial amount of weight. Discussed typical eating schedule w/ pt who noted that it is difficult for her to manage her own meals while caring for her young children throughout the day. Discussed prepared meal plan and nutrition supplement shake options.","PARENTAL","EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:non-adverse"
+D,10,Patient Communication,"Patient called to reschedule appointment on [date]. Will need to reach out to Oncology to discuss availability in the following week.",NO_SDOH,"EMPLOYMENT:notPresent,TRANSPORTATION:notPresent,HOUSING:notPresent,EDUCATION:notPresent,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:notPresent,PARENTAL:notPresent"
+E,11,H&P,"HISTORY AND PROGRESS
+PATIENT NAME: [name]
+DOB: [date]
+EDUCATION: college graduate
+ALCOHOL USAGE: 1 drink/week
+SMOKING STATUS: lifetime non-smoker
+Subjective: Pt was diagnosed with stage II NSCLC on [date]. Underwent surgical resection on [date] and multiple rounds of chemotherapy starting on [date] and ending on [date]. Pt has been in remission for 5 years and presents for a routine scan. Pt's sister accompanies for emotional support. Pt recently relocated to [location] and traveled 2 hours for this appointment, also seeking referrals to oncologists in that area.","EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent"

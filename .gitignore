@@ -1,0 +1,18 @@
+# ignore all data - avoid overwhelming repo with files and protecting PHI
+sdoh_extraction/data
+
+# ignore virtual environments
+env
+
+# ignore annotation results - may also contain PHI
+sdoh_extraction/results
+
+# ignore stored model weights
+sdoh_extraction/models
+
+# ignore runtime caches
+sdoh_extraction/__pycache__
+
+# ignore bash scripts for local filesystem runs
+sdoh_extraction/*.sh
+compile_tmp_outputs.py

@@ -4,8 +4,7 @@ This repository provides computational methods to explore trends in social deter
 
 1. [Environment Set-up](#environment-set-up)
 2. [Input Data Format](#input-data-format)
-3. [LLM-based SDoH Extraction](#llm-based-sdoh-extraction)
-4. [SDoH Prevalence Analysis](#sdoh-prevalence-analysis)
+3. [LLM-based SDoH Extraction Pipeline](#llm-based-sdoh-extraction-pipeline)
 
 ## Environment Set-up
 
@@ -85,6 +84,3 @@ If comparing the LLM-derived SDoH labels to a ground-truth annotation set, users
     python evaluate_performance.py --predictions_path ../example_synthetic_data/example_data_labeled.csv --output_csv ../example_synthetic_data/example_data_evaluation_metrics.csv
 
 See `python evaluate_performance.py -h` for additional evaluation options (ex: toggle task 2 evaluation, filter on specific notes, etc.)
-
-## SDoH Prevalence Analysis
-

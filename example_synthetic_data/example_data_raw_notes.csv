@@ -36,7 +36,7 @@ D,10,Patient Communication,"Patient called to reschedule appointment on [date]. 
 E,11,H&P,"HISTORY AND PROGRESS
 PATIENT NAME: [name]
 DOB: [date]
+Subjective: Pt was diagnosed with stage II NSCLC on [date]. Underwent surgical resection on [date] and multiple rounds of chemotherapy starting on [date] and ending on [date]. Pt has been in remission for 5 years and presents for a routine scan. Pt's sister accompanies for emotional support. Pt recently relocated to [location] and traveled 2 hours for this appointment, also seeking referrals to oncologists in that area.
 EDUCATION: college graduate
 ALCOHOL USAGE: 1 drink/week
-SMOKING STATUS: lifetime non-smoker
-Subjective: Pt was diagnosed with stage II NSCLC on [date]. Underwent surgical resection on [date] and multiple rounds of chemotherapy starting on [date] and ending on [date]. Pt has been in remission for 5 years and presents for a routine scan. Pt's sister accompanies for emotional support. Pt recently relocated to [location] and traveled 2 hours for this appointment, also seeking referrals to oncologists in that area.","EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent"
+SMOKING STATUS: lifetime non-smoker","EDUCATION,SOCIAL_SUPPORT,TRANSPORTATION","EMPLOYMENT:notPresent,TRANSPORTATION:adverse,HOUSING:notPresent,EDUCATION:non-adverse,RELATIONSHIP:notPresent,SOCIAL_SUPPORT:non-adverse,PARENTAL:notPresent"
